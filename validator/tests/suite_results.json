@@ -1,0 +1,191 @@
+{
+  "ok": true,
+  "input_sha256": "4edad3f6beb2b1eea31f1b9ea4dc17cb8787cf85779f769f20420165aed9f09b",
+  "source_sha256": "0d357f686d1742a2a58d8e35f942f89be7920bf4709af1485046f48e23c115e2",
+  "unit_tests": 6,
+  "results": [
+    {
+      "file": "bad_01.xlsx",
+      "expected": "V2_VALUE",
+      "sha256": "bf2a0b466ef3af90cc526cd59d79a5e8ac615693fc56c01dd1a6fdab4fb4b982",
+      "passed": true,
+      "diagnostics": [
+        "62-00 V2_VALUE crates.weight=0"
+      ]
+    },
+    {
+      "file": "bad_02.xlsx",
+      "expected": "V3_TARGET",
+      "sha256": "34328e5efdcfd793dffc153734b7149f971fb7b2e102b552c89cc49758290a2b",
+      "passed": true,
+      "diagnostics": [
+        "62-00 V3_TARGET three distinct non-HQ S/H targets required"
+      ]
+    },
+    {
+      "file": "bad_03.xlsx",
+      "expected": "V4_WAVE_DISJOINT",
+      "sha256": "1c8f85c23c627e2652314ac0f0c8e6c17f522f456784f7c95fa9fbb2a779dd30",
+      "passed": true,
+      "diagnostics": [
+        "62-00 V4_WAVE_DISJOINT road repeated across waves"
+      ]
+    },
+    {
+      "file": "bad_04.xlsx",
+      "expected": "V5_CLAIM",
+      "sha256": "a766d6918106d8942a8e6c1d02c9fcf5336a5bdf1d965992007da7dcc36c8c66",
+      "passed": true,
+      "diagnostics": [
+        "62-00 V5_CLAIM cargo_opt: stored=102 recomputed=101"
+      ]
+    },
+    {
+      "file": "bad_05.xlsx",
+      "expected": "V6_RATIONS",
+      "sha256": "a94b9aba57aa12deba82cd25807fea0a5d55cb72dfce9e593fff6487b4a4d7e2",
+      "passed": true,
+      "diagnostics": [
+        "62-00 V6_RATIONS planted sum/target"
+      ]
+    },
+    {
+      "file": "bad_06.xlsx",
+      "expected": "V1_ID_SET",
+      "sha256": "e156cba5e08bd34a069b65a256b5d95298f25509d4b1c577bf15d7613e2c4609",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V1_ORDER cases row=5",
+        "WORKBOOK V1_ID_SET expected exactly 50 correctly formatted case IDs"
+      ]
+    },
+    {
+      "file": "bad_07.xlsx",
+      "expected": "V5_PATTERN_COUNT",
+      "sha256": "046b9a5f061fdac976aaf28e6c6880dd7979055397c648a0ad1d903596bdb802",
+      "passed": true,
+      "diagnostics": [
+        "62-02 V5_PATTERN_COUNT recomputed=[1, 1, 1, 1, 1, 0]"
+      ]
+    },
+    {
+      "file": "bad_08.xlsx",
+      "expected": "V6_TOUR",
+      "sha256": "897209d989a44f8a9fffe025f63b1dfb457a6e57bb317170d6af4fa019c30d06",
+      "passed": true,
+      "diagnostics": [
+        "62-02 V6_TOUR tour must be a permutation starting at 0"
+      ]
+    },
+    {
+      "file": "bad_09.xlsx",
+      "expected": "V7_COAST_SHELTERS",
+      "sha256": "60ec10e7babd246002aa44b0125e600f3cdcda6f14056d85e53491db8df8f02f",
+      "passed": true,
+      "diagnostics": [
+        "62-02 V7_COAST_SHELTERS at least 25% shelters"
+      ]
+    },
+    {
+      "file": "bad_10.xlsx",
+      "expected": "V3_CLAUSE",
+      "sha256": "2d411c3e132f46c4cd101b461e5ce1a9cb8a8346e70e40054e607d7f66903ce3",
+      "passed": true,
+      "diagnostics": [
+        "62-02 V3_CLAUSE three different valid variables required"
+      ]
+    },
+    {
+      "file": "bad_11.xlsx",
+      "expected": "V1_HEADER",
+      "sha256": "8f8f0ebc423a3cd02dfdbcf4355ec12bbe90e4c84e015235d78ff51481212244",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V1_HEADER crates expected=['case_id', 'crate_id', 'cat', 'weight', 'value', 'expiry', 'serial'] actual=['case_id', 'wrong_header', 'cat', 'weight', 'value', 'expiry', 'serial']"
+      ]
+    },
+    {
+      "file": "bad_12.xlsx",
+      "expected": "V1_FORMULA",
+      "sha256": "b469ebbedc8c4a092d001217a7f76ccbde71a40f07986e185155b2f802fde9ea",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V1_FORMULA crates!D2"
+      ]
+    },
+    {
+      "file": "bad_13.xlsx",
+      "expected": "V1_MERGE",
+      "sha256": "7811f3193050413d19986d02f1a2808d56dfecadc83c70f34d32ae967789e0ce",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V1_MERGE crates",
+        "WORKBOOK V1_INTEGER crates!E2"
+      ]
+    },
+    {
+      "file": "bad_14.xlsx",
+      "expected": "V8_T46",
+      "sha256": "c05d4f14b51254b87d38fe919d6bbb73593af1d26fe1d1b20ce9003ad75aa3ae",
+      "passed": true,
+      "diagnostics": [
+        "62-46 V8_T46 monotone fields=[]"
+      ]
+    },
+    {
+      "file": "bad_15.xlsx",
+      "expected": "V8_T47",
+      "sha256": "487a54b24fe9303efd9c6ff098b6ea879832cda95b64953626fd2ef0b7ce7127",
+      "passed": true,
+      "diagnostics": [
+        "62-47 V8_T47 greedy=164 optimum=164"
+      ]
+    },
+    {
+      "file": "bad_16.xlsx",
+      "expected": "V8_T48_COST",
+      "sha256": "00457679b3585b8343813c7bf8ded0a39b3fc029ab98aa5ce30277360c1098b9",
+      "passed": true,
+      "diagnostics": [
+        "62-48 V8_T48_COST target costs=[[1, 1, 1], [1798, 1797, 1797], [1799, 1798, 1798]]"
+      ]
+    },
+    {
+      "file": "bad_17.xlsx",
+      "expected": "V8_T49_REPEAT",
+      "sha256": "ce801fe9bfd75e49d8f03645aa4146c0a6d0231326c47254f7be39fe72a09525",
+      "passed": true,
+      "diagnostics": [
+        "62-49 V8_T49_REPEAT coverage=100/80000",
+        "62-49 V8_T49_PREFIX prefix counts=[2203, 98, 94, 90, 82, 62]"
+      ]
+    },
+    {
+      "file": "bad_18.xlsx",
+      "expected": "V7_ROUTE",
+      "sha256": "e504c69c40819388716e59382e6af2152ebe3d389bed5e89011c644c025563d6",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V7_ROUTE at least five small route failures required"
+      ]
+    },
+    {
+      "file": "bad_19.xlsx",
+      "expected": "V7_RATIO_BINS",
+      "sha256": "972ed8cc79cb30a5fd72b4774c3b5142da38a06272f468298e100ce79cd3f7a4",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V7_RATIO_BINS actual=[0, 26, 0] minimum=[5,8,5]"
+      ]
+    },
+    {
+      "file": "bad_20.xlsx",
+      "expected": "V7_DUPLICATE",
+      "sha256": "871aaa7688563500fd45f71778a13a388950e939789cdeef5ab7417065eb6ad5",
+      "passed": true,
+      "diagnostics": [
+        "WORKBOOK V7_DUPLICATE module=windows cases=62-00,62-05"
+      ]
+    }
+  ]
+}
