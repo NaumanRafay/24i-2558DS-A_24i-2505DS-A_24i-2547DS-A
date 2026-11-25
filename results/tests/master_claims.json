@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "1-06",
+    "cargo_value": 826,
+    "window_count": 7,
+    "claims_match": true
+  },
+  {
+    "case_id": "1-13",
+    "cargo_value": 759,
+    "window_count": 5,
+    "claims_match": true
+  },
+  {
+    "case_id": "2-00",
+    "cargo_value": 78,
+    "window_count": 7,
+    "claims_match": true
+  },
+  {
+    "case_id": "2-07",
+    "cargo_value": 76,
+    "window_count": 7,
+    "claims_match": true
+  },
+  {
+    "case_id": "2-14",
+    "cargo_value": 468,
+    "window_count": 4,
+    "claims_match": true
+  },
+  {
+    "case_id": "3-01",
+    "cargo_value": 328,
+    "window_count": 7,
+    "claims_match": true
+  },
+  {
+    "case_id": "3-08",
+    "cargo_value": 292,
+    "window_count": 5,
+    "claims_match": true
+  },
+  {
+    "case_id": "3-15",
+    "cargo_value": 653,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "4-02",
+    "cargo_value": 509,
+    "window_count": 5,
+    "claims_match": true
+  },
+  {
+    "case_id": "4-09",
+    "cargo_value": 363,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "4-16",
+    "cargo_value": 215,
+    "window_count": 4,
+    "claims_match": true
+  },
+  {
+    "case_id": "6-03",
+    "cargo_value": 100,
+    "window_count": 6,
+    "claims_match": true
+  },
+  {
+    "case_id": "6-10",
+    "cargo_value": 218,
+    "window_count": 10,
+    "claims_match": true
+  },
+  {
+    "case_id": "6-17",
+    "cargo_value": 378,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "7-04",
+    "cargo_value": 459,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "7-11",
+    "cargo_value": 411,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "7-18",
+    "cargo_value": 356,
+    "window_count": 5,
+    "claims_match": true
+  },
+  {
+    "case_id": "8-05",
+    "cargo_value": 461,
+    "window_count": 8,
+    "claims_match": true
+  },
+  {
+    "case_id": "8-12",
+    "cargo_value": 584,
+    "window_count": 7,
+    "claims_match": true
+  },
+  {
+    "case_id": "8-19",
+    "cargo_value": 530,
+    "window_count": 10,
+    "claims_match": true
+  }
+]

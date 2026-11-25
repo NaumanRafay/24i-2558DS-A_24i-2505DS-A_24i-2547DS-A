@@ -1,0 +1,26 @@
+test_alarm_tie (test_core.CoreTests.test_alarm_tie) ... ok
+test_destination_penalty (test_core.CoreTests.test_destination_penalty) ... ok
+test_empty (test_core.CoreTests.test_empty) ... ok
+test_invalid (test_core.CoreTests.test_invalid) ... ok
+test_random_alarms (test_core.CoreTests.test_random_alarms) ... ok
+test_random_inventory (test_core.CoreTests.test_random_inventory) ... ok
+test_random_windows (test_core.CoreTests.test_random_windows) ... ok
+test_routes_reference (test_core.CoreTests.test_routes_reference) ... ok
+test_single_item_not_reused (test_core.CoreTests.test_single_item_not_reused) ... ok
+test_sort (test_core.CoreTests.test_sort) ... ok
+test_touching (test_core.CoreTests.test_touching) ... ok
+test_unreachable (test_core.CoreTests.test_unreachable) ... ok
+test_bad_refs (test_integration.IntegrationTests.test_bad_refs) ... ok
+test_calendar (test_integration.IntegrationTests.test_calendar) ... ok
+test_duplicate_roads (test_integration.IntegrationTests.test_duplicate_roads) ... ok
+test_one_based_adapter (test_integration.IntegrationTests.test_one_based_adapter) ... ok
+test_repeat (test_integration.IntegrationTests.test_repeat) ... ok
+test_sampling (test_integration.IntegrationTests.test_sampling) ... ok
+test_skip_and_day7 (test_integration.IntegrationTests.test_skip_and_day7) ... ok
+test_string_ids_and_fraction (test_integration.IntegrationTests.test_string_ids_and_fraction) ... ok
+test_wave_modulo (test_integration.IntegrationTests.test_wave_modulo) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.067s
+
+OK

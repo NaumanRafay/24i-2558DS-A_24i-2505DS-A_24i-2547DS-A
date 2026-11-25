@@ -1,0 +1,66 @@
+[
+  {
+    "module": "scheduling.py",
+    "before": "w['start'] >= last",
+    "after": "w['start'] > last",
+    "test": "test_touching",
+    "command": [
+      "C:\\Users\\LENOVO\\Desktop\\24i-2558DS-A_24i-2505DS-A_24i-2547DS-A\\venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "tests.test_core.CoreTests.test_touching",
+      "-v"
+    ],
+    "returncode": 1,
+    "killed": true,
+    "output": "test_touching (tests.test_core.CoreTests.test_touching) ... FAIL\n\n======================================================================\nFAIL: test_touching (tests.test_core.CoreTests.test_touching)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Temp\\lifeline_mutant_f2956ek6\\tests\\test_core.py\", line 11, in test_touching\n    self.assertEqual(schedule([{'window_id':1,'start':0,'finish':5},{'window_id':2,'start':5,'finish':9}])['count'],2)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 2\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "module": "inventory.py",
+    "before": "range(capacity,c['weight']-1,-1)",
+    "after": "range(c['weight'],capacity+1)",
+    "test": "test_single_item_not_reused",
+    "command": [
+      "C:\\Users\\LENOVO\\Desktop\\24i-2558DS-A_24i-2505DS-A_24i-2547DS-A\\venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "tests.test_core.CoreTests.test_single_item_not_reused",
+      "-v"
+    ],
+    "returncode": 1,
+    "killed": true,
+    "output": "test_single_item_not_reused (tests.test_core.CoreTests.test_single_item_not_reused) ... FAIL\n\n======================================================================\nFAIL: test_single_item_not_reused (tests.test_core.CoreTests.test_single_item_not_reused)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Temp\\lifeline_mutant_uqvgo6yf\\tests\\test_core.py\", line 13, in test_single_item_not_reused\n    self.assertEqual(load([{'crate_id':1,'weight':2,'value':3}],4)['objective'],3)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 6 != 3\n\n----------------------------------------------------------------------\nRan 1 test in 0.001s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "module": "routes.py",
+    "before": "r['minutes']+penalties[v]",
+    "after": "r['minutes']+penalties[u]",
+    "test": "test_destination_penalty",
+    "command": [
+      "C:\\Users\\LENOVO\\Desktop\\24i-2558DS-A_24i-2505DS-A_24i-2547DS-A\\venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "tests.test_core.CoreTests.test_destination_penalty",
+      "-v"
+    ],
+    "returncode": 1,
+    "killed": true,
+    "output": "test_destination_penalty (tests.test_core.CoreTests.test_destination_penalty) ... FAIL\n\n======================================================================\nFAIL: test_destination_penalty (tests.test_core.CoreTests.test_destination_penalty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Temp\\lifeline_mutant_rdfnyzoz\\tests\\test_core.py\", line 15, in test_destination_penalty\n    self.assertEqual(route([{'loc_id':0,'penalty':0},{'loc_id':1,'penalty':6}],[{'road_no':0,'u':0,'v':1,'minutes':1}],1)['cost'],7)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 7\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  },
+  {
+    "module": "emergency_queue.py",
+    "before": "(a['tick'],a['alarm_id'])<(b['tick'],b['alarm_id'])",
+    "after": "(a['tick'],-a['alarm_id'])<(b['tick'],-b['alarm_id'])",
+    "test": "test_alarm_tie",
+    "command": [
+      "C:\\Users\\LENOVO\\Desktop\\24i-2558DS-A_24i-2505DS-A_24i-2547DS-A\\venv\\Scripts\\python.exe",
+      "-m",
+      "unittest",
+      "tests.test_core.CoreTests.test_alarm_tie",
+      "-v"
+    ],
+    "returncode": 1,
+    "killed": true,
+    "output": "test_alarm_tie (tests.test_core.CoreTests.test_alarm_tie) ... FAIL\n\n======================================================================\nFAIL: test_alarm_tie (tests.test_core.CoreTests.test_alarm_tie)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\LENOVO\\AppData\\Local\\Temp\\lifeline_mutant_0bei33zr\\tests\\test_core.py\", line 18, in test_alarm_tie\n    self.assertEqual([x['alarm_id'] for x in release(a)['trace']],[1,2])\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Lists differ: [2, 1] != [1, 2]\n\nFirst differing element 0:\n2\n1\n\n- [2, 1]\n+ [1, 2]\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nFAILED (failures=1)\n"
+  }
+]
