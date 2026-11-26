@@ -118,3 +118,38 @@ An undefined zero denominator will be reported explicitly. A result outside its 
 **Unexpected results and explanation:** Not evaluated.  
 **Changes justified by the evidence:** None recorded yet.
 
+
+
+## Round 1 measured review — 2026-11-20T22:36:56.655469+05:00
+
+We recorded the forecasts above before the performance round in commit `8d58e2839f94742831c6f5898cb0b2d91af823e7`. The unfilled review fields above belong to that pre-run record; the completed review follows here.
+
+Our growth study contains 60 algorithm/input groups with five measured runs each: 300 OK rows, zero DNF and zero FAIL. Every group also had a discarded warm-up and separate count/memory passes. Raw results are in results/results.csv; methods and input hashes are in results/manifests/round1.json.
+
+The table checks the largest adjacent doubling in each growth series and the largest-size paired speed forecasts. Every earlier adjacent ratio remains reconstructible from summaries.csv; it is not hidden by this compact review.
+
+| Forecast | Predicted ratio | Measured ratio | Within range | Relative error |
+|---|---:|---:|---|---:|
+| A-N LifelineCapacityDP last doubling | 2 | 1.561 | Yes | 28.2% |
+| A-W LifelineCapacityDP last doubling | 2 | 2.261 | Yes | 11.5% |
+| A-JOINT LifelineCapacityDP last doubling | 4 | 4.089 | Yes | 2.2% |
+| B-GROWTH LifelineArrayDijkstra last doubling | 4 | 3.984 | Yes | 0.4% |
+| B-GROWTH LifelineAscendingBFS last doubling | 2 | 1.948 | Yes | 2.7% |
+| C-GROWTH LifelineFinishFirst last doubling | 2.3 | 1.49 | Yes | 54.3% |
+| C-GROWTH LifelineStartFirst last doubling | 2.3 | 1.688 | Yes | 36.3% |
+| D-GROWTH LifelinePriorityBuckets last doubling | 2 | 1.376 | Yes | 45.3% |
+| D-GROWTH LifelinePendingScan last doubling | 3 | 6.395 | No | 53.1% |
+| A-N largest-size speed ratio | 5 | 106.6 | No | 95.3% |
+| B-GROWTH largest-size speed ratio | 10 | 214.3 | No | 95.3% |
+| C-GROWTH largest-size speed ratio | 1 | 1.106 | Yes | 9.6% |
+| D-GROWTH largest-size speed ratio | 5 | 246.8 | No | 98.0% |
+
+### What was wrong and why
+
+The speed differences were substantially underestimated for A, B and D. At large inputs, dynamic programming evaluates many more states than greedy examines crates, array Dijkstra scans every location repeatedly, and the queue baseline repeatedly compares a growing pending list. The constants and backlog made the gaps larger than the broad pre-run ranges. The queue baseline's last doubling also exceeded its predicted range: maximum backlog and uneven workload composition matter, not just total alarm count.
+
+Some solve-only ratios are below their theoretical complete-runtime expectations because sorting is measured as preprocessing. Scheduling's measured solve series is a linear compatibility scan; its complete algorithm still includes O(n log n) merge sorting. Similarly, buckets' complete time includes arrival sorting. The fixed-n greedy capacity series has little genuine capacity dependence; its low R-squared is consistent with noise rather than a useful capacity-growth law. Submillisecond measurements are particularly sensitive to background activity and interpreter overhead. Background desktop activity limits the precision of these very short measurements.
+
+The DP fixed-capacity and fixed-count slopes are close to one, coupled n/capacity growth is close to two, and Dijkstra's slope is close to two. These are finite-range empirical observations, not proofs of asymptotic complexity. Full fitted intervals, R-squared and residual errors appear in growth_fits.csv. Memory results are incremental Python allocation peaks, not OS RSS.
+
+No algorithm choice was changed to fit the observations. The exact methods retain their objective guarantees; BFS/greedy retain their documented heuristic limitations. Both queue methods returned identical traces on paired inputs.
