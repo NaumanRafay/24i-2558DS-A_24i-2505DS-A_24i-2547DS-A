@@ -1,0 +1,14 @@
+forecast,predicted,measured,within_range,relative_error
+A-N LifelineCapacityDP last doubling,2,1.5606163532433102,True,0.28154494590778334
+A-W LifelineCapacityDP last doubling,2,2.2609014076254925,True,0.11539707425787475
+A-JOINT LifelineCapacityDP last doubling,4,4.088988527036734,True,0.021762968139512815
+B-GROWTH LifelineArrayDijkstra last doubling,4,3.9838430615593823,True,0.004055616195456621
+B-GROWTH LifelineAscendingBFS last doubling,2,1.9478753541076488,True,0.026759744037230918
+C-GROWTH LifelineFinishFirst last doubling,2.3,1.490498546836575,True,0.5431078446077695
+C-GROWTH LifelineStartFirst last doubling,2.3,1.688042565107813,True,0.36252488387524867
+D-GROWTH LifelinePriorityBuckets last doubling,2,1.3761250722523466,True,0.45335626850148
+D-GROWTH LifelinePendingScan last doubling,3,6.3949930062536895,False,0.5308829896973636
+A-N largest-size speed ratio,5,106.63132075471698,False,0.9531094619797362
+B-GROWTH largest-size speed ratio,10,214.31580860965678,False,0.9533398862880271
+C-GROWTH largest-size speed ratio,1,1.106005308560053,True,0.09584520773961293
+D-GROWTH largest-size speed ratio,5,246.81288503080245,False,0.9797417383643646
