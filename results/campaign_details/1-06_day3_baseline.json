@@ -1,0 +1,824 @@
+{
+  "case_id": "1-06",
+  "release": "master_release_v1",
+  "day": 3,
+  "baseline": true,
+  "target": 1,
+  "blocked": [
+    0
+  ],
+  "wave_mapping": {
+    "0": 0,
+    "1": 1,
+    "2": 2
+  },
+  "route": {
+    "status": "OK",
+    "path": [
+      0,
+      5,
+      1
+    ],
+    "roads": [
+      3,
+      4
+    ],
+    "cost": 114,
+    "reachable": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "counts": {
+      "comparisons": 20,
+      "moves": 39,
+      "candidate_scans": 0,
+      "edges": 14,
+      "nodes": 7
+    }
+  },
+  "load": {
+    "ids": [
+      19,
+      2,
+      1,
+      7,
+      11,
+      4,
+      18,
+      3,
+      9,
+      13,
+      15,
+      10
+    ],
+    "weight": 80,
+    "value": 1310,
+    "counts": {
+      "comparisons": 66,
+      "moves": 95,
+      "items": 19
+    }
+  },
+  "schedule": {
+    "ids": [
+      3,
+      4,
+      16,
+      13,
+      6,
+      15
+    ],
+    "count": 6,
+    "value": 239,
+    "counts": {
+      "comparisons": 34,
+      "moves": 52,
+      "windows": 13
+    }
+  },
+  "alarms": {
+    "trace": [
+      {
+        "service_tick": 0,
+        "alarm_id": 2,
+        "arrival_tick": 0,
+        "priority": 10,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 1,
+        "alarm_id": 4,
+        "arrival_tick": 0,
+        "priority": 6,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 2,
+        "alarm_id": 3,
+        "arrival_tick": 0,
+        "priority": 5,
+        "waiting_ticks": 2
+      },
+      {
+        "service_tick": 3,
+        "alarm_id": 5,
+        "arrival_tick": 1,
+        "priority": 5,
+        "waiting_ticks": 2
+      },
+      {
+        "service_tick": 4,
+        "alarm_id": 9,
+        "arrival_tick": 4,
+        "priority": 5,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 5,
+        "alarm_id": 6,
+        "arrival_tick": 2,
+        "priority": 2,
+        "waiting_ticks": 3
+      },
+      {
+        "service_tick": 6,
+        "alarm_id": 11,
+        "arrival_tick": 6,
+        "priority": 3,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 7,
+        "alarm_id": 7,
+        "arrival_tick": 3,
+        "priority": 2,
+        "waiting_ticks": 4
+      },
+      {
+        "service_tick": 8,
+        "alarm_id": 12,
+        "arrival_tick": 8,
+        "priority": 10,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 9,
+        "alarm_id": 1,
+        "arrival_tick": 0,
+        "priority": 1,
+        "waiting_ticks": 9
+      },
+      {
+        "service_tick": 10,
+        "alarm_id": 8,
+        "arrival_tick": 3,
+        "priority": 1,
+        "waiting_ticks": 7
+      },
+      {
+        "service_tick": 11,
+        "alarm_id": 10,
+        "arrival_tick": 5,
+        "priority": 1,
+        "waiting_ticks": 6
+      },
+      {
+        "service_tick": 12,
+        "alarm_id": 13,
+        "arrival_tick": 8,
+        "priority": 1,
+        "waiting_ticks": 4
+      }
+    ],
+    "max_backlog": 5,
+    "counts": {
+      "comparisons": 28,
+      "moves": 52,
+      "checks": 38,
+      "shifts": 20,
+      "enqueues": 13,
+      "dequeues": 13
+    }
+  },
+  "invariants": "PASS",
+  "input": {
+    "cases": [
+      {
+        "case_id": "1-06",
+        "group_seed": 1,
+        "case_no": 6,
+        "tier": "S",
+        "scenario": 1,
+        "capacity": 82,
+        "target_0": 4,
+        "target_1": 3,
+        "target_2": 1,
+        "edit_bound": 3,
+        "tour_length": 3058,
+        "sensor_nodes": 6,
+        "sensor_k": 2,
+        "safety_vars": 12,
+        "rations_target": 303,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "crates": [
+      {
+        "case_id": "1-06",
+        "crate_id": 1,
+        "cat": 1,
+        "weight": 3,
+        "value": 62,
+        "expiry": 886,
+        "serial": "84410438",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 2,
+        "cat": 1,
+        "weight": 4,
+        "value": 89,
+        "expiry": 140,
+        "serial": "75498347",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 3,
+        "cat": 0,
+        "weight": 14,
+        "value": 194,
+        "expiry": 384,
+        "serial": "92215044",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 4,
+        "cat": 0,
+        "weight": 5,
+        "value": 98,
+        "expiry": 839,
+        "serial": "34052858",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 5,
+        "cat": 3,
+        "weight": 6,
+        "value": 16,
+        "expiry": 565,
+        "serial": "52117982",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 6,
+        "cat": 3,
+        "weight": 20,
+        "value": 74,
+        "expiry": 646,
+        "serial": "81663741",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 7,
+        "cat": 0,
+        "weight": 4,
+        "value": 82,
+        "expiry": 912,
+        "serial": "23616363",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 8,
+        "cat": 0,
+        "weight": 19,
+        "value": 44,
+        "expiry": 118,
+        "serial": "75588648",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 9,
+        "cat": 1,
+        "weight": 5,
+        "value": 68,
+        "expiry": 215,
+        "serial": "25981765",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 10,
+        "cat": 4,
+        "weight": 9,
+        "value": 89,
+        "expiry": 286,
+        "serial": "92254262",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 11,
+        "cat": 0,
+        "weight": 10,
+        "value": 198,
+        "expiry": 648,
+        "serial": "21287152",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 12,
+        "cat": 0,
+        "weight": 11,
+        "value": 78,
+        "expiry": 12,
+        "serial": "75308610",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 13,
+        "cat": 0,
+        "weight": 8,
+        "value": 98,
+        "expiry": 504,
+        "serial": "68943550",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 14,
+        "cat": 1,
+        "weight": 11,
+        "value": 81,
+        "expiry": 946,
+        "serial": "79216273",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 15,
+        "cat": 0,
+        "weight": 6,
+        "value": 68,
+        "expiry": 461,
+        "serial": "52024040",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 16,
+        "cat": 0,
+        "weight": 16,
+        "value": 26,
+        "expiry": 530,
+        "serial": "76883272",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 17,
+        "cat": 1,
+        "weight": 16,
+        "value": 21,
+        "expiry": 978,
+        "serial": "87063362",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 18,
+        "cat": 0,
+        "weight": 9,
+        "value": 128,
+        "expiry": 502,
+        "serial": "86096481",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "crate_id": 19,
+        "cat": 0,
+        "weight": 3,
+        "value": 136,
+        "expiry": 892,
+        "serial": "47103034",
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "locations": [
+      {
+        "case_id": "1-06",
+        "loc_id": 0,
+        "type": "D",
+        "penalty": 0,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 1,
+        "type": "H",
+        "penalty": 2,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 2,
+        "type": "J",
+        "penalty": 4,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 3,
+        "type": "S",
+        "penalty": 4,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 4,
+        "type": "S",
+        "penalty": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 5,
+        "type": "S",
+        "penalty": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "loc_id": 6,
+        "type": "J",
+        "penalty": 4,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "roads": [
+      {
+        "case_id": "1-06",
+        "road_no": 0,
+        "u": 0,
+        "v": 1,
+        "minutes": 9,
+        "cable": 16,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 1,
+        "u": 0,
+        "v": 2,
+        "minutes": 36,
+        "cable": 27,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 2,
+        "u": 0,
+        "v": 3,
+        "minutes": 29,
+        "cable": 38,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 3,
+        "u": 0,
+        "v": 5,
+        "minutes": 57,
+        "cable": 89,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 4,
+        "u": 1,
+        "v": 5,
+        "minutes": 54,
+        "cable": 67,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 5,
+        "u": 1,
+        "v": 6,
+        "minutes": 8,
+        "cable": 25,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 6,
+        "u": 3,
+        "v": 4,
+        "minutes": 50,
+        "cable": 57,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "road_no": 7,
+        "u": 3,
+        "v": 6,
+        "minutes": 44,
+        "cable": 36,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "waves": [
+      {
+        "case_id": "1-06",
+        "wave_no": 0,
+        "road_no": 3,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "wave_no": 1,
+        "road_no": 0,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "wave_no": 2,
+        "road_no": 2,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "windows": [
+      {
+        "case_id": "1-06",
+        "window_id": 1,
+        "start": 666,
+        "finish": 804,
+        "value": 11,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 3,
+        "start": 24,
+        "finish": 90,
+        "value": 47,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 4,
+        "start": 90,
+        "finish": 260,
+        "value": 25,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 5,
+        "start": 633,
+        "finish": 984,
+        "value": 10,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 6,
+        "start": 553,
+        "finish": 827,
+        "value": 14,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 8,
+        "start": 686,
+        "finish": 704,
+        "value": 70,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 9,
+        "start": 1110,
+        "finish": 1281,
+        "value": 72,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 10,
+        "start": 613,
+        "finish": 1077,
+        "value": 100,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 11,
+        "start": 1174,
+        "finish": 1295,
+        "value": 68,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 13,
+        "start": 542,
+        "finish": 550,
+        "value": 16,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 14,
+        "start": 760,
+        "finish": 1125,
+        "value": 54,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 15,
+        "start": 886,
+        "finish": 1298,
+        "value": 52,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "window_id": 16,
+        "start": 317,
+        "finish": 436,
+        "value": 85,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "incidents": [
+      {
+        "case_id": "1-06",
+        "alarm_id": 1,
+        "tick": 0,
+        "priority": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 2,
+        "tick": 0,
+        "priority": 10,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 3,
+        "tick": 0,
+        "priority": 5,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 4,
+        "tick": 0,
+        "priority": 6,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 5,
+        "tick": 1,
+        "priority": 5,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 6,
+        "tick": 2,
+        "priority": 2,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 7,
+        "tick": 3,
+        "priority": 2,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 8,
+        "tick": 3,
+        "priority": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 9,
+        "tick": 4,
+        "priority": 5,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 10,
+        "tick": 5,
+        "priority": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 11,
+        "tick": 6,
+        "priority": 3,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 12,
+        "tick": 8,
+        "priority": 10,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      },
+      {
+        "case_id": "1-06",
+        "alarm_id": 13,
+        "tick": 8,
+        "priority": 1,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ],
+    "claims": [
+      {
+        "case_id": "1-06",
+        "cargo_opt": 826,
+        "window_count_opt": 7,
+        "window_value_opt": 391,
+        "drum_opt": 133,
+        "tour_opt": 3014,
+        "cover_min": 2,
+        "group_no": "1",
+        "orig_case_id": "1-06"
+      }
+    ]
+  }
+}

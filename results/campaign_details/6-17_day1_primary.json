@@ -1,0 +1,1308 @@
+{
+  "case_id": "6-17",
+  "release": "master_release_v1",
+  "day": 1,
+  "baseline": false,
+  "target": 1,
+  "blocked": [],
+  "wave_mapping": {
+    "0": 0,
+    "1": 1
+  },
+  "route": {
+    "status": "OK",
+    "path": [
+      0,
+      1
+    ],
+    "roads": [
+      0
+    ],
+    "cost": 29,
+    "reachable": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "counts": {
+      "comparisons": 52,
+      "moves": 101,
+      "candidate_scans": 121,
+      "edges": 30,
+      "nodes": 11
+    }
+  },
+  "load": {
+    "ids": [
+      3,
+      7,
+      9,
+      11,
+      13,
+      14
+    ],
+    "weight": 36,
+    "value": 378,
+    "counts": {
+      "comparisons": 48,
+      "moves": 85,
+      "transitions": 481,
+      "reconstruction": 17
+    }
+  },
+  "schedule": {
+    "ids": [
+      1,
+      2,
+      3,
+      8,
+      11,
+      12,
+      13,
+      10
+    ],
+    "count": 8,
+    "value": 467,
+    "counts": {
+      "comparisons": 26,
+      "moves": 44,
+      "windows": 11
+    }
+  },
+  "alarms": {
+    "trace": [
+      {
+        "service_tick": 0,
+        "alarm_id": 1,
+        "arrival_tick": 0,
+        "priority": 9,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 1,
+        "alarm_id": 2,
+        "arrival_tick": 0,
+        "priority": 7,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 2,
+        "alarm_id": 6,
+        "arrival_tick": 2,
+        "priority": 8,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 3,
+        "alarm_id": 3,
+        "arrival_tick": 1,
+        "priority": 7,
+        "waiting_ticks": 2
+      },
+      {
+        "service_tick": 4,
+        "alarm_id": 10,
+        "arrival_tick": 4,
+        "priority": 9,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 5,
+        "alarm_id": 9,
+        "arrival_tick": 4,
+        "priority": 7,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 6,
+        "alarm_id": 14,
+        "arrival_tick": 6,
+        "priority": 9,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 7,
+        "alarm_id": 15,
+        "arrival_tick": 7,
+        "priority": 9,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 8,
+        "alarm_id": 16,
+        "arrival_tick": 7,
+        "priority": 9,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 9,
+        "alarm_id": 17,
+        "arrival_tick": 8,
+        "priority": 9,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 10,
+        "alarm_id": 20,
+        "arrival_tick": 9,
+        "priority": 8,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 11,
+        "alarm_id": 13,
+        "arrival_tick": 6,
+        "priority": 7,
+        "waiting_ticks": 5
+      },
+      {
+        "service_tick": 12,
+        "alarm_id": 21,
+        "arrival_tick": 10,
+        "priority": 7,
+        "waiting_ticks": 2
+      },
+      {
+        "service_tick": 13,
+        "alarm_id": 27,
+        "arrival_tick": 13,
+        "priority": 10,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 14,
+        "alarm_id": 28,
+        "arrival_tick": 13,
+        "priority": 7,
+        "waiting_ticks": 1
+      },
+      {
+        "service_tick": 15,
+        "alarm_id": 5,
+        "arrival_tick": 2,
+        "priority": 6,
+        "waiting_ticks": 13
+      },
+      {
+        "service_tick": 16,
+        "alarm_id": 12,
+        "arrival_tick": 5,
+        "priority": 6,
+        "waiting_ticks": 11
+      },
+      {
+        "service_tick": 17,
+        "alarm_id": 35,
+        "arrival_tick": 17,
+        "priority": 7,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 18,
+        "alarm_id": 37,
+        "arrival_tick": 18,
+        "priority": 9,
+        "waiting_ticks": 0
+      },
+      {
+        "service_tick": 19,
+        "alarm_id": 26,
+        "arrival_tick": 12,
+        "priority": 6,
+        "waiting_ticks": 7
+      },
+      {
+        "service_tick": 20,
+        "alarm_id": 30,
+        "arrival_tick": 14,
+        "priority": 6,
+        "waiting_ticks": 6
+      },
+      {
+        "service_tick": 21,
+        "alarm_id": 31,
+        "arrival_tick": 15,
+        "priority": 6,
+        "waiting_ticks": 6
+      },
+      {
+        "service_tick": 22,
+        "alarm_id": 32,
+        "arrival_tick": 15,
+        "priority": 6,
+        "waiting_ticks": 7
+      },
+      {
+        "service_tick": 23,
+        "alarm_id": 18,
+        "arrival_tick": 8,
+        "priority": 5,
+        "waiting_ticks": 15
+      },
+      {
+        "service_tick": 24,
+        "alarm_id": 39,
+        "arrival_tick": 19,
+        "priority": 5,
+        "waiting_ticks": 5
+      },
+      {
+        "service_tick": 25,
+        "alarm_id": 4,
+        "arrival_tick": 1,
+        "priority": 4,
+        "waiting_ticks": 24
+      },
+      {
+        "service_tick": 26,
+        "alarm_id": 29,
+        "arrival_tick": 14,
+        "priority": 4,
+        "waiting_ticks": 12
+      },
+      {
+        "service_tick": 27,
+        "alarm_id": 33,
+        "arrival_tick": 16,
+        "priority": 4,
+        "waiting_ticks": 11
+      },
+      {
+        "service_tick": 28,
+        "alarm_id": 34,
+        "arrival_tick": 16,
+        "priority": 4,
+        "waiting_ticks": 12
+      },
+      {
+        "service_tick": 29,
+        "alarm_id": 36,
+        "arrival_tick": 17,
+        "priority": 4,
+        "waiting_ticks": 12
+      },
+      {
+        "service_tick": 30,
+        "alarm_id": 38,
+        "arrival_tick": 18,
+        "priority": 4,
+        "waiting_ticks": 12
+      },
+      {
+        "service_tick": 31,
+        "alarm_id": 19,
+        "arrival_tick": 9,
+        "priority": 3,
+        "waiting_ticks": 22
+      },
+      {
+        "service_tick": 32,
+        "alarm_id": 40,
+        "arrival_tick": 19,
+        "priority": 3,
+        "waiting_ticks": 13
+      },
+      {
+        "service_tick": 33,
+        "alarm_id": 7,
+        "arrival_tick": 3,
+        "priority": 2,
+        "waiting_ticks": 30
+      },
+      {
+        "service_tick": 34,
+        "alarm_id": 22,
+        "arrival_tick": 10,
+        "priority": 2,
+        "waiting_ticks": 24
+      },
+      {
+        "service_tick": 35,
+        "alarm_id": 23,
+        "arrival_tick": 11,
+        "priority": 2,
+        "waiting_ticks": 24
+      },
+      {
+        "service_tick": 36,
+        "alarm_id": 8,
+        "arrival_tick": 3,
+        "priority": 1,
+        "waiting_ticks": 33
+      },
+      {
+        "service_tick": 37,
+        "alarm_id": 11,
+        "arrival_tick": 5,
+        "priority": 1,
+        "waiting_ticks": 32
+      },
+      {
+        "service_tick": 38,
+        "alarm_id": 24,
+        "arrival_tick": 11,
+        "priority": 1,
+        "waiting_ticks": 27
+      },
+      {
+        "service_tick": 39,
+        "alarm_id": 25,
+        "arrival_tick": 12,
+        "priority": 1,
+        "waiting_ticks": 27
+      }
+    ],
+    "max_backlog": 21,
+    "counts": {
+      "comparisons": 124,
+      "moves": 240,
+      "checks": 216,
+      "shifts": 0,
+      "enqueues": 40,
+      "dequeues": 40
+    }
+  },
+  "invariants": "PASS",
+  "input": {
+    "cases": [
+      {
+        "case_id": "6-17",
+        "group_seed": 6,
+        "case_no": 17,
+        "tier": "S",
+        "scenario": 6,
+        "capacity": 38,
+        "target_0": 1,
+        "target_1": 2,
+        "target_2": 3,
+        "edit_bound": 2,
+        "tour_length": 4192,
+        "sensor_nodes": 6,
+        "sensor_k": 2,
+        "safety_vars": 9,
+        "rations_target": 2285,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "crates": [
+      {
+        "case_id": "6-17",
+        "crate_id": 1,
+        "cat": 1,
+        "weight": 13,
+        "value": 87,
+        "expiry": 298,
+        "serial": "62254559",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 2,
+        "cat": 2,
+        "weight": 11,
+        "value": 65,
+        "expiry": 291,
+        "serial": "78414701",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 3,
+        "cat": 1,
+        "weight": 1,
+        "value": 42,
+        "expiry": 81,
+        "serial": "83961369",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 4,
+        "cat": 2,
+        "weight": 14,
+        "value": 89,
+        "expiry": 71,
+        "serial": "98888173",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 5,
+        "cat": 1,
+        "weight": 10,
+        "value": 59,
+        "expiry": 33,
+        "serial": "42857569",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 6,
+        "cat": 2,
+        "weight": 7,
+        "value": 27,
+        "expiry": 265,
+        "serial": "48744953",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 7,
+        "cat": 1,
+        "weight": 4,
+        "value": 64,
+        "expiry": 275,
+        "serial": "79112223",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 8,
+        "cat": 2,
+        "weight": 16,
+        "value": 84,
+        "expiry": 288,
+        "serial": "47519548",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 9,
+        "cat": 1,
+        "weight": 5,
+        "value": 72,
+        "expiry": 42,
+        "serial": "11299761",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 10,
+        "cat": 2,
+        "weight": 13,
+        "value": 66,
+        "expiry": 409,
+        "serial": "31211391",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 11,
+        "cat": 1,
+        "weight": 10,
+        "value": 77,
+        "expiry": 612,
+        "serial": "10087602",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 12,
+        "cat": 2,
+        "weight": 17,
+        "value": 53,
+        "expiry": 517,
+        "serial": "33571845",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 13,
+        "cat": 4,
+        "weight": 9,
+        "value": 77,
+        "expiry": 933,
+        "serial": "55568662",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 14,
+        "cat": 3,
+        "weight": 7,
+        "value": 46,
+        "expiry": 168,
+        "serial": "63854507",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 15,
+        "cat": 2,
+        "weight": 13,
+        "value": 47,
+        "expiry": 772,
+        "serial": "18079430",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 16,
+        "cat": 3,
+        "weight": 16,
+        "value": 87,
+        "expiry": 817,
+        "serial": "50004646",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "crate_id": 17,
+        "cat": 3,
+        "weight": 16,
+        "value": 58,
+        "expiry": 401,
+        "serial": "82418215",
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "locations": [
+      {
+        "case_id": "6-17",
+        "loc_id": 0,
+        "type": "D",
+        "penalty": 0,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 1,
+        "type": "S",
+        "penalty": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 2,
+        "type": "H",
+        "penalty": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 3,
+        "type": "H",
+        "penalty": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 4,
+        "type": "J",
+        "penalty": 0,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 5,
+        "type": "J",
+        "penalty": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 6,
+        "type": "H",
+        "penalty": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 7,
+        "type": "J",
+        "penalty": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 8,
+        "type": "J",
+        "penalty": 0,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 9,
+        "type": "J",
+        "penalty": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "loc_id": 10,
+        "type": "J",
+        "penalty": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "roads": [
+      {
+        "case_id": "6-17",
+        "road_no": 0,
+        "u": 0,
+        "v": 1,
+        "minutes": 27,
+        "cable": 24,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 1,
+        "u": 0,
+        "v": 4,
+        "minutes": 52,
+        "cable": 1,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 2,
+        "u": 0,
+        "v": 6,
+        "minutes": 7,
+        "cable": 82,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 3,
+        "u": 1,
+        "v": 2,
+        "minutes": 56,
+        "cable": 55,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 4,
+        "u": 1,
+        "v": 5,
+        "minutes": 60,
+        "cable": 52,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 5,
+        "u": 2,
+        "v": 3,
+        "minutes": 48,
+        "cable": 92,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 6,
+        "u": 2,
+        "v": 4,
+        "minutes": 40,
+        "cable": 73,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 7,
+        "u": 3,
+        "v": 4,
+        "minutes": 20,
+        "cable": 26,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 8,
+        "u": 4,
+        "v": 5,
+        "minutes": 34,
+        "cable": 50,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 9,
+        "u": 4,
+        "v": 7,
+        "minutes": 24,
+        "cable": 3,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 10,
+        "u": 5,
+        "v": 6,
+        "minutes": 37,
+        "cable": 31,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 11,
+        "u": 6,
+        "v": 7,
+        "minutes": 47,
+        "cable": 84,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 12,
+        "u": 7,
+        "v": 8,
+        "minutes": 31,
+        "cable": 96,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 13,
+        "u": 8,
+        "v": 9,
+        "minutes": 38,
+        "cable": 17,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "road_no": 14,
+        "u": 9,
+        "v": 10,
+        "minutes": 36,
+        "cable": 15,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "waves": [
+      {
+        "case_id": "6-17",
+        "wave_no": 0,
+        "road_no": 11,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "wave_no": 0,
+        "road_no": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "wave_no": 0,
+        "road_no": 0,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "wave_no": 1,
+        "road_no": 14,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "wave_no": 1,
+        "road_no": 5,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "wave_no": 1,
+        "road_no": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "windows": [
+      {
+        "case_id": "6-17",
+        "window_id": 1,
+        "start": 0,
+        "finish": 20,
+        "value": 87,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 2,
+        "start": 20,
+        "finish": 40,
+        "value": 64,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 3,
+        "start": 40,
+        "finish": 60,
+        "value": 62,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 5,
+        "start": 1229,
+        "finish": 1440,
+        "value": 65,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 6,
+        "start": 860,
+        "finish": 1287,
+        "value": 69,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 7,
+        "start": 914,
+        "finish": 1371,
+        "value": 52,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 8,
+        "start": 60,
+        "finish": 408,
+        "value": 25,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 10,
+        "start": 1290,
+        "finish": 1440,
+        "value": 99,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 11,
+        "start": 589,
+        "finish": 669,
+        "value": 56,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 12,
+        "start": 823,
+        "finish": 1055,
+        "value": 60,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "window_id": 13,
+        "start": 1203,
+        "finish": 1244,
+        "value": 14,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "incidents": [
+      {
+        "case_id": "6-17",
+        "alarm_id": 1,
+        "tick": 0,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 2,
+        "tick": 0,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 3,
+        "tick": 1,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 4,
+        "tick": 1,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 5,
+        "tick": 2,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 6,
+        "tick": 2,
+        "priority": 8,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 7,
+        "tick": 3,
+        "priority": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 8,
+        "tick": 3,
+        "priority": 1,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 9,
+        "tick": 4,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 10,
+        "tick": 4,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 11,
+        "tick": 5,
+        "priority": 1,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 12,
+        "tick": 5,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 13,
+        "tick": 6,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 14,
+        "tick": 6,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 15,
+        "tick": 7,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 16,
+        "tick": 7,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 17,
+        "tick": 8,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 18,
+        "tick": 8,
+        "priority": 5,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 19,
+        "tick": 9,
+        "priority": 3,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 20,
+        "tick": 9,
+        "priority": 8,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 21,
+        "tick": 10,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 22,
+        "tick": 10,
+        "priority": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 23,
+        "tick": 11,
+        "priority": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 24,
+        "tick": 11,
+        "priority": 1,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 25,
+        "tick": 12,
+        "priority": 1,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 26,
+        "tick": 12,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 27,
+        "tick": 13,
+        "priority": 10,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 28,
+        "tick": 13,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 29,
+        "tick": 14,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 30,
+        "tick": 14,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 31,
+        "tick": 15,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 32,
+        "tick": 15,
+        "priority": 6,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 33,
+        "tick": 16,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 34,
+        "tick": 16,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 35,
+        "tick": 17,
+        "priority": 7,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 36,
+        "tick": 17,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 37,
+        "tick": 18,
+        "priority": 9,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 38,
+        "tick": 18,
+        "priority": 4,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 39,
+        "tick": 19,
+        "priority": 5,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      },
+      {
+        "case_id": "6-17",
+        "alarm_id": 40,
+        "tick": 19,
+        "priority": 3,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ],
+    "claims": [
+      {
+        "case_id": "6-17",
+        "cargo_opt": 378,
+        "window_count_opt": 8,
+        "window_value_opt": 467,
+        "drum_opt": 1184,
+        "tour_opt": 3150,
+        "cover_min": 2,
+        "group_no": "6",
+        "orig_case_id": "06-17"
+      }
+    ]
+  }
+}
